@@ -3,7 +3,7 @@
 Drop a fresh copy of the [`devdocs/`](devdocs/) template into any project from the
 command line. Cross-platform (Windows, Linux, macOS).
 
-## Why
+## Why?  <sub><sub><sup>*and maybe why not...*</sup></sub></sub>
 
 Agents (and people) lose context between sessions. The [`devdocs/`](devdocs/)
 bundle is a project's portable brain — a fixed place for its intent, state, and
@@ -21,6 +21,12 @@ same ground truth instead of re-deriving intent and constraints from scratch. Th
 keeps work aligned to the stated goals and resists drift and scope creep. Making
 it a one-command deploy means the scaffold is cheap enough to seed into *every*
 project, so staying on track is the path of least resistance.
+
+### So, why not?
+
+As stated and observed by [@mrexodia](https://github.com/mrexodia) it may not be the
+most efficient workflow for **you** or the **project** you're working on.  I have found 
+that it is quite efficient with my workflow. YMMV!
 
 ## Install (one line, from the repo root)
 
@@ -77,3 +83,7 @@ Remove this repo's folder from your `PATH`:
 
 - **Windows:** `[Environment]::SetEnvironmentVariable('Path', (([Environment]::GetEnvironmentVariable('Path','User') -split ';' | Where-Object { $_ -ne (Get-Location).Path }) -join ';'), 'User')`
 - **Linux/macOS:** delete the `# added by devdocs-deploy install.sh` line from `~/.bashrc`, `~/.zshrc`, or `~/.profile`.
+
+# References / Credits
+ - **[@mrexodia](https://github.com/mrexodia):** Where I first read about the idea of using devdocs, in it he warns that it may not work for *everybody* but finds it useful in some scenarios, providing some examples of it in use on his own projects. He also gives credit to this [post.](https://www.reddit.com/r/ClaudeAI/comments/1oivjvm/claude_code_is_a_beast_tips_from_6_months_of/) where he first learned of the idea
+ - **[@diet103 / "JokeGold5455"](https://github.com/diet103):** The author of the post above
